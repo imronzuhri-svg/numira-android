@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>HARA Numira — Beta</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100dvh; display: grid; place-items: center;
+    background: #070B18; color: #E8ECF6;
+    font-family: -apple-system, "Segoe UI", Roboto, system-ui, sans-serif;
+    padding: 24px;
+  }
+  .card {
+    width: 100%; max-width: 380px; background: #1A2236; border-radius: 22px;
+    padding: 28px 24px; text-align: center; border: 1px solid rgba(232,236,246,.08);
+  }
+  .mark { width: 92px; height: 92px; margin: 0 auto 18px; display: block;
+          filter: drop-shadow(0 8px 22px rgba(43,212,192,.28)); }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .ver { color: #8A93A8; font-size: 13px; margin-bottom: 22px; }
+  a.install {
+    display: block; background: #2BD4C0; color: #06210F; text-decoration: none;
+    font-weight: 700; font-size: 17px; padding: 16px; border-radius: 16px; margin-bottom: 18px;
+  }
+  .qr { background: #fff; border-radius: 16px; padding: 12px; display: inline-block; margin-bottom: 16px; }
+  .qr img { display: block; width: 200px; height: 200px; }
+  .hint { color: #8A93A8; font-size: 12.5px; line-height: 1.5; text-align: left; }
+  .hint b { color: #E8ECF6; }
+  code { color: #FFC56E; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <!-- Official HARA Numira "Iris" mark — animated (spin 60s + core breathe), from
+         docs/design/numira-logo only/svg/ic_numira_brand_anim.svg. Inlined so it is
+         self-contained (no external asset / network needed). -->
+    <svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="HARA Numira">
+      <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#2BD4C0"/><stop offset="1" stop-color="#3B6BFF"/>
+        </linearGradient>
+        <clipPath id="sq"><rect width="108" height="108" rx="24" ry="24"/></clipPath>
+      </defs>
+      <g clip-path="url(#sq)">
+        <rect width="108" height="108" fill="url(#bg)"/>
+        <g transform="scale(0.54)">
+          <g>
+            <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 100 100" to="360 100 100" dur="60s" repeatCount="indefinite" additive="sum"/>
+            <path d="M100,50 A50,50 0 0 1 138,119" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+            <g transform="rotate(120 100 100)"><path d="M100,50 A50,50 0 0 1 138,119" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/></g>
+            <g transform="rotate(240 100 100)"><path d="M100,50 A50,50 0 0 1 138,119" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/></g>
+          </g>
+          <g transform="translate(100,100)">
+            <g>
+              <animateTransform attributeName="transform" attributeType="XML" type="scale" values="1;1.07;1" dur="5.4s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" additive="sum"/>
+              <g transform="translate(-100,-100)"><circle cx="100" cy="100" r="13" fill="#FFFFFF"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </svg>
+    <h1>HARA Numira</h1>
+    <div class="ver">Private beta · v0.1.54 (55)</div>
+
+    <a class="install" href="https://github.com/imronzuhri-svg/numira-android/releases/download/v0.1.54-55/hara-numira-0.1.54-55.apk">⬇ Install / Update</a>
+
+    <div class="qr"><img src="data:image/png;base64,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" alt="Scan to open this page" /></div>
+
+    <p class="hint">
+      <b>First time?</b> Tap Install (or scan the QR on another phone). When Android warns about
+      “unknown sources”, allow it for your browser, then open the downloaded file.<br /><br />
+      <b>Already installed?</b> The app checks for updates on launch and offers a one-tap install —
+      you usually won’t need this page again.<br /><br />
+      Build is debug-signed for testing. Only install builds you received from the HARA team.<br /><br />
+      <span style="word-break:break-all">SHA-256 <code>0d7c0b2c9534d3cda5352a871c87a42d5b22577d9527e30a211c2db1bbd2740b</code></span>
+    </p>
+  </div>
+</body>
+</html>
