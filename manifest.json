@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "0.1.55",
-  "apkUrl": "https://github.com/imronzuhri-svg/numira-android/releases/download/v0.1.55-56/hara-numira-0.1.55-56.apk",
-  "sha256": "de27f421613a6a3fdaba1e90b658b82c68cbbb971d653049bb8d98607413b41a",
-  "size": 91480572,
-  "notes": "New Numira account screens: Profile (name, bio, links, picture, privacy), Security history with warnings, Your names (check, register, make main, let go), Recovery key, Your data (download, deactivate), Atlas objects. Longer server wait for signing calls."
+  "versionCode": 57,
+  "versionName": "0.1.56",
+  "apkUrl": "https://github.com/imronzuhri-svg/numira-android/releases/download/v0.1.56-57/hara-numira-0.1.56-57.apk",
+  "sha256": "7953c7d343e7c3796d209f6817a46b8a709c2b8c4542eacc080dd561d5e5d55b",
+  "size": 91628032,
+  "notes": "New five-tab layout: Home, Cards, Scan, Sharing, Me. Home shows one identity, what needs you, and one-tap proofs (Age 18+, Verified person). One scanner for every code; codes from another server or a person's ID are stopped, and adding a trusted person asks first. Sign-in, approvals, connect and proofs now show the same consent: what they learn, what they don't, and your PIN. Me has a security and recovery checklist. New Help and safety page. Prove one fact straight from a card. Prove your age or ID and check someone's proof."
 }
