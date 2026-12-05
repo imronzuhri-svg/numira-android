@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "0.1.59",
-  "apkUrl": "https://github.com/imronzuhri-svg/numira-android/releases/download/v0.1.59-60/hara-numira-0.1.59-60.apk",
-  "sha256": "26141f44115fa03b3329ad05b88b55ffd9ddf90b70ef39d6e05d26ba07db9a52",
-  "size": 91709952,
-  "notes": "Fixes a crash when opening the wallet with no network. Offline, Home and Cards show what you last saw, with the time. The Home tab shows how many things wait for your decision. Apps you allowed show their stated reason and privacy policy."
+  "versionCode": 61,
+  "versionName": "0.1.60",
+  "apkUrl": "https://github.com/imronzuhri-svg/numira-android/releases/download/v0.1.60-61/hara-numira-0.1.60-61.apk",
+  "sha256": "397d8fd1059b7b42a0e83c3a2fd93922b1186c8882c460b4b78bd6bd4ead1576",
+  "size": 91709948,
+  "notes": "0.1.60: four more screens no longer close the app when the network drops (connections, eKYC, recovery code, approvals); Scan camera note readable at large text sizes."
 }
