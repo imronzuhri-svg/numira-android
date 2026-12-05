@@ -1,8 +1,8 @@
 {
-  "versionCode": 59,
-  "versionName": "0.1.58",
-  "apkUrl": "https://github.com/imronzuhri-svg/numira-android/releases/download/v0.1.58-59/hara-numira-0.1.58-59.apk",
-  "sha256": "e18514d2865d6377a15029d6e491685f4b588f4263732a3b95aa8de7e50b8101",
-  "size": 91693568,
-  "notes": "0.1.58: you can now ask an app you removed to delete your data (Apps you allowed > Apps you removed). Shows only once the Numira server supports it."
+  "versionCode": 60,
+  "versionName": "0.1.59",
+  "apkUrl": "https://github.com/imronzuhri-svg/numira-android/releases/download/v0.1.59-60/hara-numira-0.1.59-60.apk",
+  "sha256": "26141f44115fa03b3329ad05b88b55ffd9ddf90b70ef39d6e05d26ba07db9a52",
+  "size": 91709952,
+  "notes": "Fixes a crash when opening the wallet with no network. Offline, Home and Cards show what you last saw, with the time. The Home tab shows how many things wait for your decision. Apps you allowed show their stated reason and privacy policy."
 }
