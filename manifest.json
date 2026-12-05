@@ -1,8 +1,8 @@
 {
-  "versionCode": 61,
-  "versionName": "0.1.60",
-  "apkUrl": "https://github.com/imronzuhri-svg/numira-android/releases/download/v0.1.60-61/hara-numira-0.1.60-61.apk",
-  "sha256": "397d8fd1059b7b42a0e83c3a2fd93922b1186c8882c460b4b78bd6bd4ead1576",
+  "versionCode": 62,
+  "versionName": "0.1.61",
+  "apkUrl": "https://github.com/imronzuhri-svg/numira-android/releases/download/v0.1.61-62/hara-numira-0.1.61-62.apk",
+  "sha256": "b9390a9e17b19ae818dd61fcc37e26c85c9c909499470a1b4c95da7e852e5fdc",
   "size": 91709948,
-  "notes": "0.1.60: four more screens no longer close the app when the network drops (connections, eKYC, recovery code, approvals); Scan camera note readable at large text sizes."
+  "notes": "0.1.61: offline the wallet shows the same screens as last time and says plainly what cannot be checked; anti-scam line under every Numira PIN; server errors in plain words; screen-reader labels in Indonesian."
 }
