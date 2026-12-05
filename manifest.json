@@ -1,8 +1,9 @@
 {
-  "versionCode": 62,
-  "versionName": "0.1.61",
-  "apkUrl": "https://github.com/imronzuhri-svg/numira-android/releases/download/v0.1.61-62/hara-numira-0.1.61-62.apk",
-  "sha256": "b9390a9e17b19ae818dd61fcc37e26c85c9c909499470a1b4c95da7e852e5fdc",
-  "size": 91709948,
-  "notes": "0.1.61: offline the wallet shows the same screens as last time and says plainly what cannot be checked; anti-scam line under every Numira PIN; server errors in plain words; screen-reader labels in Indonesian."
+  "versionCode": 63,
+  "versionName": "0.1.62",
+  "apkUrl": "https://github.com/imronzuhri-svg/numira-android/releases/download/v0.1.62-63/hara-numira-0.1.62-63.apk",
+  "sha256": "11ef7471e2632d77e5d6c4755334926315806f22d2b716a558a253c90d3cfda3",
+  "size": 77346918,
+  "notes": "0.1.62: release build (not debuggable), new signing key with in-place update, signed updates only, demo mode removed. Needs Android 9 or newer.",
+  "sig": "nRJx26n6aAe128RRsUlnmVt/YuQ+ymIAExaBJTbMSjPumYatXv256lsXNZnOJTRZVMmtUSs/HShnSWDRSuR6DA=="
 }
