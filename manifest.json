@@ -1,9 +1,9 @@
 {
-  "versionCode": 65,
-  "versionName": "0.1.64",
-  "apkUrl": "https://github.com/imronzuhri-svg/numira-android/releases/download/v0.1.64-65/hara-numira-0.1.64-65.apk",
-  "sha256": "5a6fe039961bbafcee0552db7aaede4d2722dee51c8e2b438c3d92579be66a64",
-  "size": 77346974,
-  "notes": "If Numira ends this phone's session (signed out elsewhere, phone removed, account reset), Home now says so and asks you to sign in again, instead of showing old details as if offline. A busy or restarting server no longer signs you out.",
-  "sig": "0z13fI8Fsjfp5sgRdSOzF8au/2+3XGmtjYbpo989fY3hXQZHghAt4tgF4uiYSUH9I141IUIFu//OmDbok7FeBw=="
+  "versionCode": 66,
+  "versionName": "0.1.65",
+  "apkUrl": "https://github.com/imronzuhri-svg/numira-android/releases/download/v0.1.65-66/hara-numira-0.1.65-66.apk",
+  "sha256": "d7378191e52967042860542d441df33ab516c297dcb9a2a9ae7941294b4a07c8",
+  "size": 77462036,
+  "notes": "Face photo kept sealed on the phone. App PIN: the wait after wrong tries can't be skipped by changing the date, and the stored PIN needs this phone to check. A new fingerprint needs your screen lock first. A short note on your data before you start (also in Help and safety). Signing out another device asks for your Numira PIN. Codes and addresses in JetBrains Mono.",
+  "sig": "75oRMfswHiFk6h+IgtE78uiw6dmtudoqJdSQOXB3tVMLQfXbXF1IVMdaCpSvAQitOHjGuG1O4gw75+OzVbDbCw=="
 }
