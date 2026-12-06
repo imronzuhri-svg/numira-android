@@ -1,9 +1,9 @@
 {
-  "versionCode": 64,
-  "versionName": "0.1.63",
-  "apkUrl": "https://github.com/imronzuhri-svg/numira-android/releases/download/v0.1.63-64/hara-numira-0.1.63-64.apk",
-  "sha256": "fb68630319f474d0199c1aca3afd1e1906d7c7944485ad7d3e248fd0eb63cf72",
+  "versionCode": 65,
+  "versionName": "0.1.64",
+  "apkUrl": "https://github.com/imronzuhri-svg/numira-android/releases/download/v0.1.64-65/hara-numira-0.1.64-65.apk",
+  "sha256": "5a6fe039961bbafcee0552db7aaede4d2722dee51c8e2b438c3d92579be66a64",
   "size": 77346974,
-  "notes": "0.1.63: no screenshots of the wallet, erase-this-phone asks first and ends the session, copied ID numbers clear after a minute, sign-in shows where Allow sends you.",
-  "sig": "94YxtI+NOll4h9X2R5blayVAxMkjybXAUE7Q+3zhJsvvs5zeJYqA4UKn3dG+/+rRxzj9uQgPzXpCsFBNC4hkCQ=="
+  "notes": "If Numira ends this phone's session (signed out elsewhere, phone removed, account reset), Home now says so and asks you to sign in again, instead of showing old details as if offline. A busy or restarting server no longer signs you out.",
+  "sig": "0z13fI8Fsjfp5sgRdSOzF8au/2+3XGmtjYbpo989fY3hXQZHghAt4tgF4uiYSUH9I141IUIFu//OmDbok7FeBw=="
 }
